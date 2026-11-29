@@ -151,3 +151,24 @@ section { padding: 44px 0; }
   .book .cover { max-width: 220px; margin: 0 auto; }
   .apps { grid-template-columns: 1fr; }
 }
+
+/* Free chapter sample (novels/chapter-one/): a cream "page" for comfortable long reading */
+.reader { max-width: 720px; margin: 10px auto 34px; background: #f7f2e4; color: #1f2420; border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(26px, 6vw, 56px) clamp(20px, 6vw, 64px); font-size: 1.08rem; line-height: 1.75; }
+.reader p { margin: 0 0 1em; text-align: left; }
+.reader a { color: #6b4e14; }
+.reader .reader-cnum { text-align: center; text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.85rem; color: #8a6a25; margin: 0 0 6px; }
+.reader .reader-title { text-align: center; font-size: clamp(1.45rem, 3.6vw, 1.9rem); line-height: 1.25; margin: 0 0 22px; color: #1f2420; }
+.reader .place { text-align: center; font-style: italic; color: #5c5a52; margin-bottom: 24px; }
+.reader blockquote.epi { margin: 0 auto 10px; max-width: 560px; padding: 0; border: 0; font-style: italic; color: #3d3f39; font-size: 0.98rem; }
+.reader blockquote.epi .attr { text-align: right; font-style: normal; font-size: 0.9rem; color: #5c5a52; }
+.reader .after-epi { height: 18px; }
+.reader .sb { text-align: center; color: #8a6a25; letter-spacing: 0.2em; margin: 1.4em 0; }
+.reader em { font-style: italic; }
+.reader .reader-end { text-align: center; font-style: italic; color: #8a6a25; margin: 2em 0 0; }
+.reader-cta { max-width: 720px; margin: 0 auto 40px; text-align: center; }
+.reader-cta h2 { margin: 0 0 10px; }
+.reader-cta p { color: var(--muted); margin: 0 auto 18px; max-width: 600px; }
+.reader-cta .btn-row { justify-content: center; }
+/* Discourage casual copying of the free chapter (it can still be read aloud by screen readers) */
+.reader { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.reader .reader-copy { text-align: center; font-size: 0.8rem; color: #6d6a60; margin: 1.6em 0 0; }

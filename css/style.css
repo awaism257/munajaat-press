@@ -92,6 +92,10 @@ section { padding: 44px 0; }
 .app { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .app h3 { margin: 0 0 6px; font-size: 1.1rem; }
 .app p { color: var(--muted); font-size: 0.93rem; margin: 0 0 12px; }
+.app { display: flex; flex-direction: column; }
+.app-shot { display: block; width: 100%; height: auto; aspect-ratio: 480 / 738; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--line); margin: 0 0 16px; }
+.app .btn-row { margin-top: auto; }
+.app .btn { font-size: 0.88rem; padding: 8px 16px; }
 
 /* About / contact */
 .prose { max-width: 760px; margin: 0 auto; }

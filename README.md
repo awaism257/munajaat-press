@@ -5,9 +5,10 @@ Hosted on Cloudflare Pages from this repository's `main` branch.
 
 - `index.html` – home page: new release, series tiles, early readers, about, contact (also redirects old `#anchor` links to the series pages)
 - `classics/`, `novels/`, `manga/`, `children/`, `apps/` – one page per series (`index.html` in each)
+- `urdu/cry-across-the-sea/` – free Urdu book with audio, 16 chapters; built by `Islamic_Manga_Books/Muhammad_bin_Qasim_Novel/urdu/web/build_web.py`, so edit it there
 - `privacy.html`, `404.html`
 - `css/style.css`
-- `fonts/` – self-hosted subsets of Noto Serif and Amiri (SIL Open Font License; see `fonts/`)
+- `fonts/` – self-hosted subsets of Noto Serif, Noto Nastaliq Urdu and Amiri (SIL Open Font License; see `fonts/`)
 - `images/` – covers, logo, Readers' Favorite seal
 - `downloads/` – free colouring sample PDF
 

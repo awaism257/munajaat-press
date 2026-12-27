@@ -7,6 +7,9 @@
 .ur-top h1 { font-size: clamp(1.6rem, 6.5vw, 2.4rem); line-height: 2.1; margin: 0; }
 .ur-top p { margin: 0; color: var(--muted); }
 .ur-top a { text-decoration: none; }
+/* big start button above the picture (27 Dec 2026: ad visitors did not find Chapter 1) */
+.ur-top .ur-start { display: inline-block; margin: 14px 0 8px; padding: 6px 34px 12px; font-size: 1.35rem; line-height: 2.1; }
+.ur-top .ur-start svg { width: .8em; height: .8em; fill: currentColor; margin-left: 12px; vertical-align: -.02em; }
 .ur-pic { max-width: 720px; margin: 14px auto; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .ur-pic img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 45%; }
 .reader.ur { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; font-size: 1.22rem; line-height: 2.45; padding: clamp(20px, 5vw, 48px) clamp(14px, 5vw, 56px); overflow-wrap: break-word; }

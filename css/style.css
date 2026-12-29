@@ -104,6 +104,13 @@ section { padding: 44px 0; }
 .prose { max-width: 760px; margin: 0 auto; }
 .prose p { margin: 0 0 14px; }
 .contact-box { text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; max-width: 640px; margin: 0 auto; }
+/* Homepage: early readers and About side by side */
+.pair { display: grid; grid-template-columns: 0.76fr 1fr; gap: 26px; }
+.pair .contact-box { max-width: none; width: 100%; scroll-margin-top: 20px; }
+.pair .stack { display: grid; gap: 26px; grid-template-rows: 1fr auto; }
+.pair .contact-box { padding: 26px 28px; }
+.pair .contact-box > p:last-child { margin-bottom: 0; }
+@media (max-width: 860px) { .pair { grid-template-columns: 1fr; } .pair .stack { display: contents; } .pair #early-readers { order: -1; } }
 .contact-box a.email { font-size: 1.2rem; font-weight: 700; }
 
 /* Footer */

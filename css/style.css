@@ -72,6 +72,7 @@ section { padding: 44px 0; }
 /* Book cards */
 .books { display: grid; gap: 26px; }
 .book { display: grid; grid-template-columns: 210px 1fr; gap: 28px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); scroll-margin-top: 20px; }
+.book.heroes { grid-template-columns: 340px 1fr; }
 .book.series-card { grid-template-columns: 1fr; gap: 22px; }
 .book .cover img { border-radius: 6px; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5); }
 .book.series-card .cover img { width: 100%; border-radius: 8px; }
@@ -133,6 +134,15 @@ section { padding: 44px 0; }
 .feature .sub { color: var(--gold); font-style: italic; margin: 4px 0 14px; font-size: 1.1rem; }
 .feature p { margin: 0 0 18px; }
 
+.feature + .feature { margin-top: 26px; }
+.feature.square { grid-template-columns: 340px 1fr; }
+
+/* One line of Urdu on English pages (small font file with only these letters) */
+@font-face { font-family: "Nastaliq Title"; src: url("../fonts/NotoNastaliqUrdu-Title.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+.ur-line { font-family: "Nastaliq Title", "Jameel Noori Nastaleeq", serif; font-weight: 700; direction: rtl; text-align: left; line-height: 2.2; color: var(--gold); }
+.tile .ur-line { color: var(--gold); font-size: 1.15rem; margin: 0 0 6px; }
+.book .ur-line { font-size: 1.3rem; margin: 0 0 8px; }
+
 /* Homepage: series tiles */
 .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
 .tile { display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; color: var(--cream); text-decoration: none; box-shadow: var(--shadow); transition: border-color 0.15s, transform 0.15s; }
@@ -146,7 +156,9 @@ section { padding: 44px 0; }
 
 @media (max-width: 760px) {
   .feature { grid-template-columns: 1fr; padding: 22px; text-align: center; }
+  .feature.square { grid-template-columns: 1fr; }
   .feature-cover { max-width: 200px; margin: 0 auto; }
+  .feature.square .feature-cover { max-width: 340px; }
   .feature .btn-row { justify-content: center; }
   .tiles { grid-template-columns: 1fr; }
   .tile { grid-template-columns: 90px 1fr; padding: 16px; gap: 16px; }
@@ -154,8 +166,10 @@ section { padding: 44px 0; }
   .brand img { width: 190px; }
   .nav { justify-content: center; gap: 16px; }
   .book { grid-template-columns: 1fr; padding: 20px; }
+  .book.heroes { grid-template-columns: 1fr; }
   .book .cover { max-width: 220px; margin: 0 auto; }
   .book.series-card .cover { max-width: none; }
+  .book.heroes .cover { max-width: 340px; }
   .apps { grid-template-columns: 1fr; }
 }
 

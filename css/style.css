@@ -212,3 +212,5 @@ section { padding: 44px 0; }
 .soon-grid img { border-radius: 4px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45); margin-bottom: 8px; }
 @media (max-width: 900px) { .soon-grid { grid-template-columns: repeat(5, 1fr); } }
 @media (max-width: 760px) { .soon-grid { grid-template-columns: repeat(3, 1fr); } }
+.series-links { justify-content: center; margin: 0 0 26px; }
+.series-links .btn { font-size: 0.88rem; padding: 8px 18px; }

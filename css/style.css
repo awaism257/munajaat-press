@@ -200,3 +200,15 @@ section { padding: 44px 0; }
 /* Discourage casual copying of the free chapter (it can still be read aloud by screen readers) */
 .reader { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .reader .reader-copy { text-align: center; font-size: 0.8rem; color: #6d6a60; margin: 1.6em 0 0; }
+
+/* Classical works: series groups */
+.series-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 40px; }
+.series { padding: 0; margin: 0 0 56px; scroll-margin-top: 90px; }
+.series:last-of-type { margin-bottom: 0; }
+.series .group-title { margin-top: 0; }
+.soon-title { text-align: center; color: var(--gold); font-size: 1.1rem; margin: 34px 0 16px; }
+.soon-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(9, 1fr); gap: 14px; }
+.soon-grid li { text-align: center; font-size: 0.8rem; line-height: 1.35; color: var(--muted); }
+.soon-grid img { border-radius: 4px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45); margin-bottom: 8px; }
+@media (max-width: 900px) { .soon-grid { grid-template-columns: repeat(5, 1fr); } }
+@media (max-width: 760px) { .soon-grid { grid-template-columns: repeat(3, 1fr); } }

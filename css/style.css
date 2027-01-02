@@ -228,3 +228,5 @@ section { padding: 44px 0; }
 .pick .btn-row { margin-top: auto; justify-content: center; }
 .pick .btn { font-size: 0.88rem; padding: 8px 16px; }
 @media (max-width: 760px) { .picks { grid-template-columns: 1fr; } }
+@media (min-width: 901px) { .soon-grid.six { grid-template-columns: repeat(6, 1fr); } .soon-grid.five { grid-template-columns: repeat(5, 1fr); } }
+.series-intro { text-align: center; color: var(--muted); margin: 10px auto 18px; max-width: 640px; }
